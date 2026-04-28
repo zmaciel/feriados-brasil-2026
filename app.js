@@ -347,7 +347,7 @@ function renderMetrics() {
   elements.metrics.innerHTML = [
     ["Feriados nacionais", holidayCount],
     ["Pontos facultativos", optionalCount],
-    ["Feriados em dia util", weekdayHolidayCount],
+    ["Feriados em dia útil", weekdayHolidayCount],
     ["Próxima data", nextLabel],
   ]
     .map(

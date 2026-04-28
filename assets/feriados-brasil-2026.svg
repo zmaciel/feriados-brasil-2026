@@ -1,80 +1,74 @@
 <svg width="1200" height="920" viewBox="0 0 1200 920" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Calendario visual dos feriados do Brasil em 2026</title>
-  <desc id="desc">Composicao grafica com calendario, cores do Brasil e marcadores de datas oficiais.</desc>
+  <title id="title">Calendário visual dos feriados do Brasil em 2026</title>
+  <desc id="desc">Pôster gráfico com calendário, contorno do Brasil e marcadores de datas oficiais.</desc>
   <defs>
-    <linearGradient id="sky" x1="156" y1="37" x2="1068" y2="845" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#EAF4EF"/>
-      <stop offset="0.52" stop-color="#F8F3D7"/>
-      <stop offset="1" stop-color="#DDEBFF"/>
+    <linearGradient id="poster" x1="92" y1="45" x2="1109" y2="870" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF4C9"/>
+      <stop offset="0.47" stop-color="#F7F0DF"/>
+      <stop offset="1" stop-color="#DDEAE2"/>
     </linearGradient>
-    <linearGradient id="green" x1="259" y1="239" x2="962" y2="745" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0D7C59"/>
-      <stop offset="1" stop-color="#064E3B"/>
+    <linearGradient id="deep" x1="227" y1="139" x2="1004" y2="755" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B5D42"/>
+      <stop offset="1" stop-color="#052F25"/>
     </linearGradient>
-    <filter id="softShadow" x="88" y="108" width="1023" height="734" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+    <linearGradient id="blue" x1="654" y1="190" x2="873" y2="497" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2364AA"/>
+      <stop offset="1" stop-color="#173E7F"/>
+    </linearGradient>
+    <filter id="lift" x="88" y="80" width="1024" height="764" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
       <feFlood flood-opacity="0" result="BackgroundImageFix"/>
       <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-      <feOffset dy="26"/>
-      <feGaussianBlur stdDeviation="34"/>
-      <feColorMatrix type="matrix" values="0 0 0 0 0.05 0 0 0 0 0.12 0 0 0 0 0.09 0 0 0 0.22 0"/>
-      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_4"/>
-      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_4" result="shape"/>
+      <feOffset dy="30"/>
+      <feGaussianBlur stdDeviation="40"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.04 0 0 0 0 0.13 0 0 0 0 0.09 0 0 0 0.28 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="shadow"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="shadow" result="shape"/>
     </filter>
-    <pattern id="paper" width="54" height="54" patternUnits="userSpaceOnUse">
-      <rect width="54" height="54" fill="white" fill-opacity="0"/>
-      <path d="M0 53.5H54M53.5 0V54" stroke="#12352A" stroke-opacity="0.06"/>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" stroke="#12352A" stroke-opacity="0.07"/>
     </pattern>
   </defs>
-  <rect width="1200" height="920" rx="54" fill="url(#sky)"/>
-  <circle cx="1026" cy="178" r="88" fill="#F3C537"/>
-  <circle cx="171" cy="760" r="72" fill="#2364AA" fill-opacity="0.16"/>
-  <circle cx="1045" cy="738" r="38" fill="#D84B39" fill-opacity="0.18"/>
-  <path d="M129 679C239 542 363 514 501 594C639 674 745 632 833 469C921 306 1008 279 1072 389" stroke="#0D7C59" stroke-opacity="0.18" stroke-width="36" stroke-linecap="round"/>
-  <g filter="url(#softShadow)">
-    <rect x="151" y="143" width="898" height="582" rx="48" fill="#FAFBF7"/>
-    <rect x="151" y="143" width="898" height="582" rx="48" fill="url(#paper)"/>
-    <path d="M151 191C151 164.49 172.49 143 199 143H1001C1027.51 143 1049 164.49 1049 191V269H151V191Z" fill="url(#green)"/>
-    <circle cx="253" cy="201" r="27" fill="#FAFBF7"/>
-    <circle cx="389" cy="201" r="27" fill="#FAFBF7"/>
-    <circle cx="811" cy="201" r="27" fill="#FAFBF7"/>
-    <circle cx="947" cy="201" r="27" fill="#FAFBF7"/>
-    <rect x="233" y="101" width="40" height="115" rx="20" fill="#12352A"/>
-    <rect x="369" y="101" width="40" height="115" rx="20" fill="#12352A"/>
-    <rect x="791" y="101" width="40" height="115" rx="20" fill="#12352A"/>
-    <rect x="927" y="101" width="40" height="115" rx="20" fill="#12352A"/>
-    <text x="226" y="346" fill="#12352A" font-family="Arial, sans-serif" font-size="58" font-weight="800">BRASIL 2026</text>
-    <text x="226" y="397" fill="#52645D" font-family="Arial, sans-serif" font-size="24" font-weight="600">Feriados nacionais e pontos facultativos</text>
-    <g transform="translate(226 456)">
-      <rect width="154" height="132" rx="24" fill="#F3C537"/>
-      <text x="34" y="67" fill="#12352A" font-family="Arial, sans-serif" font-size="56" font-weight="800">10</text>
-      <text x="31" y="98" fill="#12352A" font-family="Arial, sans-serif" font-size="18" font-weight="700">feriados</text>
+  <rect width="1200" height="920" rx="54" fill="#052F25"/>
+  <path d="M0 716L1200 244V920H0V716Z" fill="#0B5D42"/>
+  <path d="M0 0H1200V264L0 736V0Z" fill="url(#poster)"/>
+  <path d="M105 144H1095" stroke="#052F25" stroke-opacity="0.18" stroke-width="2"/>
+  <path d="M105 776H1095" stroke="#FFF6D7" stroke-opacity="0.24" stroke-width="2"/>
+  <g filter="url(#lift)">
+    <rect x="170" y="134" width="860" height="640" rx="36" fill="#FFFCF1"/>
+    <rect x="170" y="134" width="860" height="640" rx="36" fill="url(#grid)"/>
+    <path d="M170 170C170 150.118 186.118 134 206 134H994C1013.88 134 1030 150.118 1030 170V272H170V170Z" fill="url(#deep)"/>
+    <text x="220" y="214" fill="#FFF6D7" font-family="Georgia, serif" font-size="54" font-weight="700">Brasil 2026</text>
+    <text x="224" y="249" fill="#F2C94C" font-family="Arial, sans-serif" font-size="18" font-weight="800">FERIADOS NACIONAIS E PONTOS FACULTATIVOS</text>
+    <g transform="translate(220 330)">
+      <text x="0" y="0" fill="#052F25" font-family="Georgia, serif" font-size="118" font-weight="700">10</text>
+      <text x="10" y="42" fill="#5E6E66" font-family="Arial, sans-serif" font-size="22" font-weight="800">feriados nacionais</text>
+      <rect x="0" y="76" width="280" height="6" rx="3" fill="#F2C94C"/>
     </g>
-    <g transform="translate(404 456)">
-      <rect width="154" height="132" rx="24" fill="#2364AA"/>
-      <text x="50" y="67" fill="white" font-family="Arial, sans-serif" font-size="56" font-weight="800">9</text>
-      <text x="26" y="98" fill="white" font-family="Arial, sans-serif" font-size="18" font-weight="700">facultativos</text>
+    <g transform="translate(220 552)">
+      <text x="0" y="0" fill="#173E7F" font-family="Georgia, serif" font-size="94" font-weight="700">9</text>
+      <text x="8" y="36" fill="#5E6E66" font-family="Arial, sans-serif" font-size="22" font-weight="800">pontos facultativos</text>
+      <rect x="0" y="70" width="222" height="6" rx="3" fill="#2364AA"/>
     </g>
-    <g transform="translate(631 324)">
-      <path d="M188 15C225 46 254 91 273 137C292 183 329 195 364 219C399 243 404 294 369 319C334 344 298 322 262 332C226 342 209 397 165 401C121 405 119 355 94 328C69 301 20 304 7 265C-6 226 44 204 51 166C58 128 32 88 58 55C84 22 137 -28 188 15Z" fill="url(#green)"/>
-      <path d="M172 68L302 206L174 343L44 206L172 68Z" fill="#F3C537"/>
-      <circle cx="174" cy="207" r="63" fill="#2364AA"/>
-      <path d="M119 188C155 180 204 181 232 202" stroke="white" stroke-width="12" stroke-linecap="round"/>
+    <g transform="translate(560 314)">
+      <path d="M194 7C233 38 265 87 280 138C296 192 342 207 365 251C389 296 357 341 310 345C263 349 242 386 200 405C158 424 114 397 111 351C108 305 59 298 38 263C17 228 37 190 56 157C76 124 54 74 89 45C124 16 151 -27 194 7Z" fill="url(#deep)"/>
+      <path d="M185 70L315 208L185 346L55 208L185 70Z" fill="#F2C94C"/>
+      <circle cx="185" cy="208" r="65" fill="url(#blue)"/>
+      <path d="M129 190C166 181 209 183 241 204" stroke="#FFF6D7" stroke-width="12" stroke-linecap="round"/>
     </g>
-    <g fill="#D84B39">
-      <circle cx="274" cy="644" r="10"/>
-      <circle cx="326" cy="644" r="10"/>
-      <circle cx="378" cy="644" r="10"/>
-      <circle cx="430" cy="644" r="10"/>
-      <circle cx="482" cy="644" r="10"/>
-      <circle cx="534" cy="644" r="10"/>
-      <circle cx="586" cy="644" r="10"/>
-      <circle cx="638" cy="644" r="10"/>
-      <circle cx="690" cy="644" r="10"/>
-      <circle cx="742" cy="644" r="10"/>
-      <circle cx="794" cy="644" r="10"/>
-      <circle cx="846" cy="644" r="10"/>
-      <circle cx="898" cy="644" r="10"/>
+    <g transform="translate(572 612)">
+      <path d="M0 0H384" stroke="#052F25" stroke-opacity="0.14" stroke-width="6" stroke-linecap="round"/>
+      <g fill="#C94B38">
+        <circle cx="0" cy="0" r="11"/>
+        <circle cx="48" cy="0" r="11"/>
+        <circle cx="96" cy="0" r="11"/>
+        <circle cx="144" cy="0" r="11"/>
+        <circle cx="192" cy="0" r="11"/>
+        <circle cx="240" cy="0" r="11"/>
+        <circle cx="288" cy="0" r="11"/>
+        <circle cx="336" cy="0" r="11"/>
+        <circle cx="384" cy="0" r="11"/>
+      </g>
+      <text x="0" y="64" fill="#052F25" font-family="Arial, sans-serif" font-size="22" font-weight="800">JAN · FEV · ABR · MAI · JUN · SET · OUT · NOV · DEZ</text>
     </g>
-    <path d="M236 644H908" stroke="#12352A" stroke-opacity="0.12" stroke-width="4" stroke-linecap="round"/>
   </g>
 </svg>
