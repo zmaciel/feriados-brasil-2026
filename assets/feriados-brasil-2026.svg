@@ -1,0 +1,80 @@
+<svg width="1200" height="920" viewBox="0 0 1200 920" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Calendario visual dos feriados do Brasil em 2026</title>
+  <desc id="desc">Composicao grafica com calendario, cores do Brasil e marcadores de datas oficiais.</desc>
+  <defs>
+    <linearGradient id="sky" x1="156" y1="37" x2="1068" y2="845" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF4EF"/>
+      <stop offset="0.52" stop-color="#F8F3D7"/>
+      <stop offset="1" stop-color="#DDEBFF"/>
+    </linearGradient>
+    <linearGradient id="green" x1="259" y1="239" x2="962" y2="745" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D7C59"/>
+      <stop offset="1" stop-color="#064E3B"/>
+    </linearGradient>
+    <filter id="softShadow" x="88" y="108" width="1023" height="734" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="26"/>
+      <feGaussianBlur stdDeviation="34"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.05 0 0 0 0 0.12 0 0 0 0 0.09 0 0 0 0.22 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_4"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_4" result="shape"/>
+    </filter>
+    <pattern id="paper" width="54" height="54" patternUnits="userSpaceOnUse">
+      <rect width="54" height="54" fill="white" fill-opacity="0"/>
+      <path d="M0 53.5H54M53.5 0V54" stroke="#12352A" stroke-opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="920" rx="54" fill="url(#sky)"/>
+  <circle cx="1026" cy="178" r="88" fill="#F3C537"/>
+  <circle cx="171" cy="760" r="72" fill="#2364AA" fill-opacity="0.16"/>
+  <circle cx="1045" cy="738" r="38" fill="#D84B39" fill-opacity="0.18"/>
+  <path d="M129 679C239 542 363 514 501 594C639 674 745 632 833 469C921 306 1008 279 1072 389" stroke="#0D7C59" stroke-opacity="0.18" stroke-width="36" stroke-linecap="round"/>
+  <g filter="url(#softShadow)">
+    <rect x="151" y="143" width="898" height="582" rx="48" fill="#FAFBF7"/>
+    <rect x="151" y="143" width="898" height="582" rx="48" fill="url(#paper)"/>
+    <path d="M151 191C151 164.49 172.49 143 199 143H1001C1027.51 143 1049 164.49 1049 191V269H151V191Z" fill="url(#green)"/>
+    <circle cx="253" cy="201" r="27" fill="#FAFBF7"/>
+    <circle cx="389" cy="201" r="27" fill="#FAFBF7"/>
+    <circle cx="811" cy="201" r="27" fill="#FAFBF7"/>
+    <circle cx="947" cy="201" r="27" fill="#FAFBF7"/>
+    <rect x="233" y="101" width="40" height="115" rx="20" fill="#12352A"/>
+    <rect x="369" y="101" width="40" height="115" rx="20" fill="#12352A"/>
+    <rect x="791" y="101" width="40" height="115" rx="20" fill="#12352A"/>
+    <rect x="927" y="101" width="40" height="115" rx="20" fill="#12352A"/>
+    <text x="226" y="346" fill="#12352A" font-family="Arial, sans-serif" font-size="58" font-weight="800">BRASIL 2026</text>
+    <text x="226" y="397" fill="#52645D" font-family="Arial, sans-serif" font-size="24" font-weight="600">Feriados nacionais e pontos facultativos</text>
+    <g transform="translate(226 456)">
+      <rect width="154" height="132" rx="24" fill="#F3C537"/>
+      <text x="34" y="67" fill="#12352A" font-family="Arial, sans-serif" font-size="56" font-weight="800">10</text>
+      <text x="31" y="98" fill="#12352A" font-family="Arial, sans-serif" font-size="18" font-weight="700">feriados</text>
+    </g>
+    <g transform="translate(404 456)">
+      <rect width="154" height="132" rx="24" fill="#2364AA"/>
+      <text x="50" y="67" fill="white" font-family="Arial, sans-serif" font-size="56" font-weight="800">9</text>
+      <text x="26" y="98" fill="white" font-family="Arial, sans-serif" font-size="18" font-weight="700">facultativos</text>
+    </g>
+    <g transform="translate(631 324)">
+      <path d="M188 15C225 46 254 91 273 137C292 183 329 195 364 219C399 243 404 294 369 319C334 344 298 322 262 332C226 342 209 397 165 401C121 405 119 355 94 328C69 301 20 304 7 265C-6 226 44 204 51 166C58 128 32 88 58 55C84 22 137 -28 188 15Z" fill="url(#green)"/>
+      <path d="M172 68L302 206L174 343L44 206L172 68Z" fill="#F3C537"/>
+      <circle cx="174" cy="207" r="63" fill="#2364AA"/>
+      <path d="M119 188C155 180 204 181 232 202" stroke="white" stroke-width="12" stroke-linecap="round"/>
+    </g>
+    <g fill="#D84B39">
+      <circle cx="274" cy="644" r="10"/>
+      <circle cx="326" cy="644" r="10"/>
+      <circle cx="378" cy="644" r="10"/>
+      <circle cx="430" cy="644" r="10"/>
+      <circle cx="482" cy="644" r="10"/>
+      <circle cx="534" cy="644" r="10"/>
+      <circle cx="586" cy="644" r="10"/>
+      <circle cx="638" cy="644" r="10"/>
+      <circle cx="690" cy="644" r="10"/>
+      <circle cx="742" cy="644" r="10"/>
+      <circle cx="794" cy="644" r="10"/>
+      <circle cx="846" cy="644" r="10"/>
+      <circle cx="898" cy="644" r="10"/>
+    </g>
+    <path d="M236 644H908" stroke="#12352A" stroke-opacity="0.12" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

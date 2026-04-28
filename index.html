@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feriados no Brasil em 2026</title>
+    <meta
+      name="description"
+      content="Site interativo com os feriados nacionais e pontos facultativos de 2026 no Brasil, com explicações sobre cada data."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Ir para o início">Feriados 2026</a>
+      <nav class="topnav" aria-label="Navegação principal">
+        <a href="#calendario">Calendário</a>
+        <a href="#linha-do-tempo">Datas</a>
+        <a href="#fonte">Fonte</a>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__copy">
+          <p class="eyebrow">Brasil • calendário federal oficial</p>
+          <h1 id="hero-title">Feriados no Brasil em 2026</h1>
+          <p class="hero__lead">
+            Explore as datas, descubra o motivo de cada feriado e veja o que é feriado nacional ou ponto facultativo.
+          </p>
+          <div class="hero__actions" aria-label="Ações principais">
+            <a class="button button--primary" href="#calendario">Explorar calendário</a>
+            <button class="button button--ghost" type="button" id="jumpToNext">Próximo feriado</button>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <img src="assets/feriados-brasil-2026.svg" alt="" />
+        </div>
+      </section>
+
+      <section class="overview" aria-labelledby="overview-title">
+        <div>
+          <p class="section-kicker">Resumo de 2026</p>
+          <h2 id="overview-title">O ano concentra feriados longos, datas cívicas e celebrações religiosas.</h2>
+        </div>
+        <dl class="metrics" id="metrics" aria-label="Resumo dos feriados"></dl>
+      </section>
+
+      <section class="calendar-shell" id="calendario" aria-labelledby="calendar-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Calendário interativo</p>
+            <h2 id="calendar-title">Filtre, clique e entenda cada data.</h2>
+          </div>
+          <p>
+            Carnaval e Corpus Christi aparecem como ponto facultativo no calendário federal; leis locais podem mudar a
+            folga na sua cidade ou estado.
+          </p>
+        </div>
+
+        <div class="toolbar" aria-label="Filtros do calendário">
+          <label class="search">
+            <span>Buscar</span>
+            <input id="searchInput" type="search" placeholder="Ex.: Tiradentes, Natal, junho" autocomplete="off" />
+          </label>
+
+          <div class="segmented" role="group" aria-label="Filtrar por tipo">
+            <button class="segmented__item is-active" type="button" data-filter="todos">Todos</button>
+            <button class="segmented__item" type="button" data-filter="feriado">Feriados</button>
+            <button class="segmented__item" type="button" data-filter="facultativo">Pontos facultativos</button>
+          </div>
+
+          <label class="switch">
+            <input id="futureOnly" type="checkbox" />
+            <span>Só próximos</span>
+          </label>
+        </div>
+
+        <div class="workspace">
+          <aside class="month-panel" aria-label="Meses com datas oficiais">
+            <div class="month-panel__head">
+              <span>Meses</span>
+              <button type="button" id="clearMonth">Todos</button>
+            </div>
+            <div class="month-grid" id="monthGrid"></div>
+          </aside>
+
+          <section class="timeline" id="linha-do-tempo" aria-labelledby="timeline-title">
+            <div class="timeline__head">
+              <h2 id="timeline-title">Linha do tempo</h2>
+              <span id="resultCount" aria-live="polite"></span>
+            </div>
+            <div id="holidayList" class="holiday-list"></div>
+          </section>
+
+          <aside class="detail-panel" id="holidayDetail" aria-live="polite"></aside>
+        </div>
+      </section>
+
+      <section class="source-band" id="fonte" aria-labelledby="source-title">
+        <div>
+          <p class="section-kicker">Base dos dados</p>
+          <h2 id="source-title">Calendário oficial federal publicado pelo MGI.</h2>
+        </div>
+        <p>
+          As datas seguem a Portaria MGI nº 11.460/2025, divulgada pelo Governo Federal. Estados e municípios podem ter
+          feriados próprios além desta lista.
+        </p>
+        <a
+          class="source-link"
+          href="https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/dezembro/confira-o-calendario-oficial-de-feriados-nacionais-e-pontos-facultativos-em-2026"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Ver fonte oficial
+        </a>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
